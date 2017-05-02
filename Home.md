@@ -1,4 +1,5 @@
-13579246
-
-
-Y50e8ekr0dqqAx84xkD2PX5XAYVYasUsIDd6pSIXIIVoLUbeLqAuAX8OjbYA9klOGfW8whO24QmtqhkPVK4IkN3GOMuFBKzlAZLbmKf9w7ymsETlPnTRLqL85sbVhrZ9eNM6Ks9eIBIZcjpc0uHGN7NjU55PbWm24ayqT14DdP308fZPADGJgX31wTura9Sj
+	public static String loginUrl = "http://dzhy.weiedi.com/ecShop/front/login";
+	public static String homeUrl = "http://dzhy.weiedi.com/ecShop/front/home";
+	public static String checkLogin = "http://dzhy.weiedi.com/ecShop/biz/user/checkLogin";
+	public static String register = "http://dzhy.weiedi.com/ecShop/biz/user/register";
+	public static String save = "http://dzhy.weiedi.com/ecShop/biz/user/save";
